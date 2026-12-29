@@ -1,0 +1,53 @@
+model,variant,class,precision,recall,f1,support
+logistic_regression,all_features,Bird,1.0,1.0,1.0,105
+logistic_regression,all_features,Drone,1.0,1.0,1.0,105
+logistic_regression,all_features,Aircraft,1.0,1.0,1.0,105
+logistic_regression,all_features,Stealth UAV,1.0,1.0,1.0,105
+logistic_regression,shape_only,Bird,0.9905660377358491,1.0,0.995260663507109,105
+logistic_regression,shape_only,Drone,1.0,1.0,1.0,105
+logistic_regression,shape_only,Aircraft,1.0,1.0,1.0,105
+logistic_regression,shape_only,Stealth UAV,1.0,0.9904761904761905,0.9952153110047847,105
+random_forest,all_features,Bird,1.0,1.0,1.0,105
+random_forest,all_features,Drone,1.0,1.0,1.0,105
+random_forest,all_features,Aircraft,1.0,1.0,1.0,105
+random_forest,all_features,Stealth UAV,1.0,1.0,1.0,105
+random_forest,shape_only,Bird,1.0,1.0,1.0,105
+random_forest,shape_only,Drone,1.0,1.0,1.0,105
+random_forest,shape_only,Aircraft,1.0,1.0,1.0,105
+random_forest,shape_only,Stealth UAV,1.0,1.0,1.0,105
+cnn,amplitude,Bird,1.0,1.0,1.0,105
+cnn,amplitude,Drone,1.0,1.0,1.0,105
+cnn,amplitude,Aircraft,1.0,1.0,1.0,105
+cnn,amplitude,Stealth UAV,1.0,1.0,1.0,105
+cnn,all_channels,Bird,1.0,1.0,1.0,105
+cnn,all_channels,Drone,1.0,1.0,1.0,105
+cnn,all_channels,Aircraft,1.0,1.0,1.0,105
+cnn,all_channels,Stealth UAV,1.0,1.0,1.0,105
+cnn,shape_only,Bird,1.0,1.0,1.0,105
+cnn,shape_only,Drone,1.0,1.0,1.0,105
+cnn,shape_only,Aircraft,1.0,1.0,1.0,105
+cnn,shape_only,Stealth UAV,1.0,1.0,1.0,105
+lstm,amplitude,Bird,1.0,1.0,1.0,105
+lstm,amplitude,Drone,1.0,1.0,1.0,105
+lstm,amplitude,Aircraft,1.0,1.0,1.0,105
+lstm,amplitude,Stealth UAV,1.0,1.0,1.0,105
+lstm,all_channels,Bird,1.0,1.0,1.0,105
+lstm,all_channels,Drone,1.0,1.0,1.0,105
+lstm,all_channels,Aircraft,1.0,1.0,1.0,105
+lstm,all_channels,Stealth UAV,1.0,1.0,1.0,105
+lstm,shape_only,Bird,1.0,1.0,1.0,105
+lstm,shape_only,Drone,1.0,1.0,1.0,105
+lstm,shape_only,Aircraft,1.0,1.0,1.0,105
+lstm,shape_only,Stealth UAV,1.0,1.0,1.0,105
+gru,amplitude,Bird,1.0,1.0,1.0,105
+gru,amplitude,Drone,0.9722222222222222,1.0,0.9859154929577465,105
+gru,amplitude,Aircraft,1.0,1.0,1.0,105
+gru,amplitude,Stealth UAV,1.0,0.9714285714285714,0.9855072463768116,105
+gru,all_channels,Bird,1.0,1.0,1.0,105
+gru,all_channels,Drone,1.0,0.9904761904761905,0.9952153110047847,105
+gru,all_channels,Aircraft,1.0,1.0,1.0,105
+gru,all_channels,Stealth UAV,0.9905660377358491,1.0,0.995260663507109,105
+gru,shape_only,Bird,1.0,0.9904761904761905,0.9952153110047847,105
+gru,shape_only,Drone,1.0,1.0,1.0,105
+gru,shape_only,Aircraft,1.0,1.0,1.0,105
+gru,shape_only,Stealth UAV,0.9905660377358491,1.0,0.995260663507109,105

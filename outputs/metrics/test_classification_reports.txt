@@ -1,0 +1,155 @@
+=== logistic_regression__all_features ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    1.0000    1.0000       105
+
+    accuracy                         1.0000       420
+   macro avg     1.0000    1.0000    1.0000       420
+weighted avg     1.0000    1.0000    1.0000       420
+
+=== logistic_regression__shape_only ===
+              precision    recall  f1-score   support
+
+        Bird     0.9906    1.0000    0.9953       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    0.9905    0.9952       105
+
+    accuracy                         0.9976       420
+   macro avg     0.9976    0.9976    0.9976       420
+weighted avg     0.9976    0.9976    0.9976       420
+
+=== random_forest__all_features ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    1.0000    1.0000       105
+
+    accuracy                         1.0000       420
+   macro avg     1.0000    1.0000    1.0000       420
+weighted avg     1.0000    1.0000    1.0000       420
+
+=== random_forest__shape_only ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    1.0000    1.0000       105
+
+    accuracy                         1.0000       420
+   macro avg     1.0000    1.0000    1.0000       420
+weighted avg     1.0000    1.0000    1.0000       420
+
+=== cnn__amplitude ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    1.0000    1.0000       105
+
+    accuracy                         1.0000       420
+   macro avg     1.0000    1.0000    1.0000       420
+weighted avg     1.0000    1.0000    1.0000       420
+
+=== cnn__all_channels ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    1.0000    1.0000       105
+
+    accuracy                         1.0000       420
+   macro avg     1.0000    1.0000    1.0000       420
+weighted avg     1.0000    1.0000    1.0000       420
+
+=== cnn__shape_only ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    1.0000    1.0000       105
+
+    accuracy                         1.0000       420
+   macro avg     1.0000    1.0000    1.0000       420
+weighted avg     1.0000    1.0000    1.0000       420
+
+=== lstm__amplitude ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    1.0000    1.0000       105
+
+    accuracy                         1.0000       420
+   macro avg     1.0000    1.0000    1.0000       420
+weighted avg     1.0000    1.0000    1.0000       420
+
+=== lstm__all_channels ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    1.0000    1.0000       105
+
+    accuracy                         1.0000       420
+   macro avg     1.0000    1.0000    1.0000       420
+weighted avg     1.0000    1.0000    1.0000       420
+
+=== lstm__shape_only ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    1.0000    1.0000       105
+
+    accuracy                         1.0000       420
+   macro avg     1.0000    1.0000    1.0000       420
+weighted avg     1.0000    1.0000    1.0000       420
+
+=== gru__amplitude ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     0.9722    1.0000    0.9859       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     1.0000    0.9714    0.9855       105
+
+    accuracy                         0.9929       420
+   macro avg     0.9931    0.9929    0.9929       420
+weighted avg     0.9931    0.9929    0.9929       420
+
+=== gru__all_channels ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    1.0000    1.0000       105
+       Drone     1.0000    0.9905    0.9952       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     0.9906    1.0000    0.9953       105
+
+    accuracy                         0.9976       420
+   macro avg     0.9976    0.9976    0.9976       420
+weighted avg     0.9976    0.9976    0.9976       420
+
+=== gru__shape_only ===
+              precision    recall  f1-score   support
+
+        Bird     1.0000    0.9905    0.9952       105
+       Drone     1.0000    1.0000    1.0000       105
+    Aircraft     1.0000    1.0000    1.0000       105
+ Stealth UAV     0.9906    1.0000    0.9953       105
+
+    accuracy                         0.9976       420
+   macro avg     0.9976    0.9976    0.9976       420
+weighted avg     0.9976    0.9976    0.9976       420

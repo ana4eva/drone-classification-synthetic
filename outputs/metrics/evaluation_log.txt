@@ -1,0 +1,79 @@
+Test-set evaluation:
+  logistic_regression__all_features  accuracy 1.0000  macro F1 1.0000  errors 0  log loss 0.0014
+  logistic_regression__shape_only    accuracy 0.9976  macro F1 0.9976  errors 1  log loss 0.0087
+  random_forest__all_features        accuracy 1.0000  macro F1 1.0000  errors 0  log loss 0.0020
+  random_forest__shape_only          accuracy 1.0000  macro F1 1.0000  errors 0  log loss 0.0030
+  cnn__amplitude                     accuracy 1.0000  macro F1 1.0000  errors 0  log loss 0.0000
+  cnn__all_channels                  accuracy 1.0000  macro F1 1.0000  errors 0  log loss 0.0000
+  cnn__shape_only                    accuracy 1.0000  macro F1 1.0000  errors 0  log loss 0.0011
+  lstm__amplitude                    accuracy 1.0000  macro F1 1.0000  errors 0  log loss 0.0000
+  lstm__all_channels                 accuracy 1.0000  macro F1 1.0000  errors 0  log loss 0.0000
+  lstm__shape_only                   accuracy 1.0000  macro F1 1.0000  errors 0  log loss 0.0002
+  gru__amplitude                     accuracy 0.9929  macro F1 0.9929  errors 3  log loss 0.0546
+  gru__all_channels                  accuracy 0.9976  macro F1 0.9976  errors 1  log loss 0.0100
+  gru__shape_only                    accuracy 0.9976  macro F1 0.9976  errors 1  log loss 0.0196
+Robustness: added noise
+  noise level 30: done
+  noise level 20: done
+  noise level 15: done
+  noise level 10: done
+  noise level 5: done
+  noise level 0: done
+Robustness: gain change
+  gain level 0.5: done
+  gain level 0.75: done
+  gain level 1.0: done
+  gain level 1.5: done
+  gain level 2.0: done
+
+Test summary (saved to outputs\metrics\test_summary.csv ):
+              model      variant  accuracy  macro_f1  n_errors  log_loss  roc_auc_ovr  uav_missed  uav_false_alarms
+logistic_regression all_features    1.0000    1.0000         0    0.0014          1.0           0                 0
+logistic_regression   shape_only    0.9976    0.9976         1    0.0087          1.0           1                 0
+      random_forest all_features    1.0000    1.0000         0    0.0020          1.0           0                 0
+      random_forest   shape_only    1.0000    1.0000         0    0.0030          1.0           0                 0
+                cnn    amplitude    1.0000    1.0000         0    0.0000          1.0           0                 0
+                cnn all_channels    1.0000    1.0000         0    0.0000          1.0           0                 0
+                cnn   shape_only    1.0000    1.0000         0    0.0011          1.0           0                 0
+               lstm    amplitude    1.0000    1.0000         0    0.0000          1.0           0                 0
+               lstm all_channels    1.0000    1.0000         0    0.0000          1.0           0                 0
+               lstm   shape_only    1.0000    1.0000         0    0.0002          1.0           0                 0
+                gru    amplitude    0.9929    0.9929         3    0.0546          1.0           0                 0
+                gru all_channels    0.9976    0.9976         1    0.0100          1.0           0                 0
+                gru   shape_only    0.9976    0.9976         1    0.0196          1.0           0                 1
+
+Mean accuracy with added noise (columns = SNR in dB):
+level                                 30     20     15     10     5      0 
+experiment                                                                 
+logistic_regression__all_features  1.000  1.000  1.000  1.000  0.921  0.506
+logistic_regression__shape_only    0.998  0.998  0.998  0.965  0.684  0.325
+random_forest__all_features        1.000  1.000  1.000  0.963  0.737  0.403
+random_forest__shape_only          1.000  1.000  1.000  0.925  0.481  0.313
+cnn__amplitude                     1.000  1.000  1.000  1.000  0.959  0.719
+cnn__all_channels                  1.000  1.000  1.000  1.000  0.999  0.827
+cnn__shape_only                    1.000  0.999  0.999  0.985  0.706  0.377
+lstm__amplitude                    1.000  1.000  1.000  1.000  0.998  0.925
+lstm__all_channels                 1.000  1.000  0.999  0.998  0.964  0.679
+lstm__shape_only                   1.000  0.999  0.994  0.959  0.827  0.559
+gru__amplitude                     0.993  0.994  0.993  0.983  0.868  0.656
+gru__all_channels                  0.998  0.997  0.994  0.959  0.789  0.538
+gru__shape_only                    0.998  0.998  0.997  0.975  0.850  0.451
+
+Accuracy after a gain change (columns = gain factor):
+level                               0.50   0.75   1.00   1.50   2.00
+experiment                                                          
+logistic_regression__all_features  0.921  0.995  1.000  0.990  0.883
+logistic_regression__shape_only    0.998  0.998  0.998  0.998  0.998
+random_forest__all_features        0.995  1.000  1.000  0.998  0.998
+random_forest__shape_only          1.000  1.000  1.000  1.000  1.000
+cnn__amplitude                     0.995  1.000  1.000  1.000  0.995
+cnn__all_channels                  0.500  0.950  1.000  0.840  0.671
+cnn__shape_only                    1.000  1.000  1.000  1.000  1.000
+lstm__amplitude                    0.295  0.548  1.000  0.929  0.686
+lstm__all_channels                 0.250  0.426  1.000  0.590  0.500
+lstm__shape_only                   1.000  1.000  1.000  1.000  1.000
+gru__amplitude                     0.250  0.479  0.993  0.595  0.500
+gru__all_channels                  0.250  0.376  0.998  0.507  0.500
+gru__shape_only                    0.998  0.998  0.998  0.998  0.998
+
+Figures saved to outputs\figures\evaluation

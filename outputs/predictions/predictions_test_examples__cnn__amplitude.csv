@@ -1,0 +1,9 @@
+signal,model,predicted_class,confidence,P(Bird),P(Drone),P(Aircraft),P(Stealth UAV),uncertain,features_outside_training_range,true_class,correct
+test_examples#0,cnn__amplitude,Bird,1.0,1.0,0.0,7.9789625e-16,1.7885957e-18,False,,Bird,True
+test_examples#1,cnn__amplitude,Aircraft,1.0,2.6958425e-11,2.1409482e-24,1.0,4.3412253e-19,False,,Aircraft,True
+test_examples#2,cnn__amplitude,Stealth UAV,1.0,1.8896718e-13,3.2644256e-20,1.3905116e-34,1.0,False,,Stealth UAV,True
+test_examples#3,cnn__amplitude,Drone,1.0,0.0,1.0,0.0,1.7089469e-11,False,,Drone,True
+test_examples#4,cnn__amplitude,Stealth UAV,1.0,1.8081691e-13,1.2082876e-17,1.7330714e-32,1.0,False,,Stealth UAV,True
+test_examples#5,cnn__amplitude,Aircraft,1.0,1.33937375e-11,1.7711334e-25,1.0,8.257292e-20,False,,Aircraft,True
+test_examples#6,cnn__amplitude,Bird,1.0,1.0,0.0,5.9757545e-26,3.2611306e-18,False,,Bird,True
+test_examples#7,cnn__amplitude,Drone,1.0,0.0,1.0,0.0,1.029265e-11,False,,Drone,True

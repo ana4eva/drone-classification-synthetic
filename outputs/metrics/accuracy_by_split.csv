@@ -1,0 +1,14 @@
+model,variant,train_accuracy,train_errors,validation_accuracy,validation_errors,test_accuracy,test_errors
+logistic_regression,all_features,1.0,0,1.0,0,1.0,0
+logistic_regression,shape_only,1.0,0,0.9976190476190476,1,0.9976190476190476,1
+random_forest,all_features,1.0,0,1.0,0,1.0,0
+random_forest,shape_only,1.0,0,0.9976190476190476,1,1.0,0
+cnn,amplitude,1.0,0,1.0,0,1.0,0
+cnn,all_channels,1.0,0,1.0,0,1.0,0
+cnn,shape_only,1.0,0,1.0,0,1.0,0
+lstm,amplitude,1.0,0,1.0,0,1.0,0
+lstm,all_channels,1.0,0,1.0,0,1.0,0
+lstm,shape_only,1.0,0,1.0,0,1.0,0
+gru,amplitude,1.0,0,1.0,0,0.9928571428571429,3
+gru,all_channels,0.9989795918367347,2,0.9976190476190476,1,0.9976190476190476,1
+gru,shape_only,1.0,0,1.0,0,0.9976190476190476,1

@@ -1,0 +1,129 @@
+
+=== logistic_regression | input: all_features ===
+  -> validation accuracy 1.0000, validation loss 0.0013 (0 s)
+
+=== logistic_regression | input: shape_only ===
+  -> validation accuracy 0.9976, validation loss 0.0094 (0 s)
+
+=== random_forest | input: all_features ===
+  -> validation accuracy 1.0000, validation loss 0.0016 (2 s)
+
+=== random_forest | input: shape_only ===
+  -> validation accuracy 0.9976, validation loss 0.0036 (2 s)
+
+=== cnn | input: amplitude ===
+  epoch   1  train loss 1.0574 acc 0.545 | val loss 0.4098 acc 0.774
+  epoch  10  train loss 0.0071 acc 0.999 | val loss 0.0000 acc 1.000
+  epoch  20  train loss 0.0073 acc 0.998 | val loss 0.0051 acc 0.998
+  epoch  30  train loss 0.0114 acc 0.997 | val loss 0.0000 acc 1.000
+  epoch  40  train loss 0.0085 acc 0.998 | val loss 0.0000 acc 1.000
+  epoch  50  train loss 0.0010 acc 0.999 | val loss 0.0000 acc 1.000
+  epoch  60  train loss 0.0007 acc 1.000 | val loss 0.0000 acc 1.000
+  early stop at epoch 70 (no improvement since epoch 55)
+  -> validation accuracy 1.0000, validation loss 0.0000 (16 s)
+
+=== cnn | input: all_channels ===
+  epoch   1  train loss 0.9830 acc 0.684 | val loss 0.2477 acc 1.000
+  epoch  10  train loss 0.0009 acc 1.000 | val loss 0.0000 acc 1.000
+  epoch  20  train loss 0.0022 acc 0.999 | val loss 0.0000 acc 1.000
+  epoch  30  train loss 0.0008 acc 1.000 | val loss 0.0000 acc 1.000
+  epoch  40  train loss 0.0012 acc 1.000 | val loss 0.0000 acc 1.000
+  epoch  50  train loss 0.0070 acc 0.998 | val loss 0.0000 acc 1.000
+  epoch  60  train loss 0.0009 acc 0.999 | val loss 0.0000 acc 1.000
+  early stop at epoch 62 (no improvement since epoch 47)
+  -> validation accuracy 1.0000, validation loss 0.0000 (13 s)
+
+=== cnn | input: shape_only ===
+  epoch   1  train loss 1.0610 acc 0.549 | val loss 0.3605 acc 0.998
+  epoch  10  train loss 0.0203 acc 0.996 | val loss 0.0001 acc 1.000
+  epoch  20  train loss 0.0060 acc 0.998 | val loss 0.0000 acc 1.000
+  epoch  30  train loss 0.0056 acc 0.998 | val loss 0.0000 acc 1.000
+  epoch  40  train loss 0.0051 acc 0.998 | val loss 0.0000 acc 1.000
+  epoch  50  train loss 0.0043 acc 0.998 | val loss 0.0000 acc 1.000
+  epoch  60  train loss 0.0083 acc 0.998 | val loss 0.0000 acc 1.000
+  epoch  70  train loss 0.0020 acc 0.999 | val loss 0.0000 acc 1.000
+  early stop at epoch 72 (no improvement since epoch 57)
+  -> validation accuracy 1.0000, validation loss 0.0000 (16 s)
+
+=== lstm | input: amplitude ===
+  epoch   1  train loss 1.1850 acc 0.408 | val loss 0.8845 acc 0.536
+  epoch  10  train loss 0.2731 acc 0.884 | val loss 0.2388 acc 0.895
+  epoch  20  train loss 0.0150 acc 0.996 | val loss 0.0034 acc 0.998
+  epoch  30  train loss 0.0073 acc 0.999 | val loss 0.0006 acc 1.000
+  epoch  40  train loss 0.0088 acc 0.998 | val loss 0.0003 acc 1.000
+  epoch  50  train loss 0.0043 acc 0.999 | val loss 0.0002 acc 1.000
+  epoch  60  train loss 0.0003 acc 1.000 | val loss 0.0001 acc 1.000
+  epoch  70  train loss 0.0001 acc 1.000 | val loss 0.0081 acc 0.998
+  epoch  80  train loss 0.0001 acc 1.000 | val loss 0.0000 acc 1.000
+  -> validation accuracy 1.0000, validation loss 0.0000 (32 s)
+
+=== lstm | input: all_channels ===
+  epoch   1  train loss 1.1521 acc 0.546 | val loss 0.7509 acc 0.657
+  epoch  10  train loss 0.0140 acc 0.997 | val loss 0.0255 acc 0.998
+  epoch  20  train loss 0.0410 acc 0.993 | val loss 0.0012 acc 1.000
+  epoch  30  train loss 0.0015 acc 1.000 | val loss 0.0004 acc 1.000
+  epoch  40  train loss 0.0004 acc 1.000 | val loss 0.0002 acc 1.000
+  epoch  50  train loss 0.0006 acc 1.000 | val loss 0.0002 acc 1.000
+  epoch  60  train loss 0.0005 acc 1.000 | val loss 0.0002 acc 1.000
+  epoch  70  train loss 0.0001 acc 1.000 | val loss 0.0000 acc 1.000
+  epoch  80  train loss 0.0001 acc 1.000 | val loss 0.0000 acc 1.000
+  -> validation accuracy 1.0000, validation loss 0.0000 (26 s)
+
+=== lstm | input: shape_only ===
+  epoch   1  train loss 1.1400 acc 0.436 | val loss 0.8617 acc 0.550
+  epoch  10  train loss 0.2227 acc 0.932 | val loss 0.2676 acc 0.871
+  epoch  20  train loss 0.1888 acc 0.939 | val loss 0.0445 acc 0.988
+  epoch  30  train loss 0.0251 acc 0.994 | val loss 0.0045 acc 0.998
+  epoch  40  train loss 0.0178 acc 0.996 | val loss 0.0021 acc 1.000
+  epoch  50  train loss 0.0008 acc 1.000 | val loss 0.0028 acc 0.998
+  epoch  60  train loss 0.0003 acc 1.000 | val loss 0.0001 acc 1.000
+  epoch  70  train loss 0.0366 acc 0.993 | val loss 0.0112 acc 0.990
+  early stop at epoch 77 (no improvement since epoch 62)
+  -> validation accuracy 1.0000, validation loss 0.0001 (26 s)
+
+=== gru | input: amplitude ===
+  epoch   1  train loss 1.2034 acc 0.427 | val loss 0.8624 acc 0.500
+  epoch  10  train loss 0.0237 acc 0.994 | val loss 0.0109 acc 0.998
+  epoch  20  train loss 0.0057 acc 0.999 | val loss 0.0189 acc 0.995
+  epoch  30  train loss 0.0518 acc 0.988 | val loss 0.0135 acc 0.995
+  epoch  40  train loss 0.0005 acc 1.000 | val loss 0.0002 acc 1.000
+  epoch  50  train loss 0.0003 acc 1.000 | val loss 0.0001 acc 1.000
+  epoch  60  train loss 0.0002 acc 1.000 | val loss 0.0001 acc 1.000
+  epoch  70  train loss 0.0001 acc 1.000 | val loss 0.0000 acc 1.000
+  epoch  80  train loss 0.0001 acc 1.000 | val loss 0.0000 acc 1.000
+  -> validation accuracy 1.0000, validation loss 0.0000 (76 s)
+
+=== gru | input: all_channels ===
+  epoch   1  train loss 1.1172 acc 0.517 | val loss 0.4697 acc 0.750
+  epoch  10  train loss 0.0564 acc 0.982 | val loss 0.0110 acc 0.998
+  epoch  20  train loss 0.0029 acc 0.999 | val loss 0.0326 acc 0.995
+  early stop at epoch 25 (no improvement since epoch 10)
+  -> validation accuracy 0.9976, validation loss 0.0110 (24 s)
+
+=== gru | input: shape_only ===
+  epoch   1  train loss 1.1418 acc 0.451 | val loss 0.8616 acc 0.510
+  epoch  10  train loss 0.0353 acc 0.991 | val loss 0.0394 acc 0.986
+  epoch  20  train loss 0.0754 acc 0.983 | val loss 0.0522 acc 0.988
+  epoch  30  train loss 0.0083 acc 0.998 | val loss 0.0028 acc 0.998
+  epoch  40  train loss 0.0145 acc 0.996 | val loss 0.0032 acc 1.000
+  epoch  50  train loss 0.0004 acc 1.000 | val loss 0.0001 acc 1.000
+  epoch  60  train loss 0.0002 acc 1.000 | val loss 0.0001 acc 1.000
+  epoch  70  train loss 0.0001 acc 1.000 | val loss 0.0000 acc 1.000
+  epoch  80  train loss 0.0002 acc 1.000 | val loss 0.0075 acc 0.998
+  -> validation accuracy 1.0000, validation loss 0.0000 (75 s)
+
+Validation summary (saved to outputs\metrics\validation_summary.csv ):
+              model      variant  cv_accuracy_mean  train_accuracy  val_accuracy  val_loss  best_epoch  seconds
+logistic_regression all_features            1.0000          1.0000        1.0000    0.0013         NaN   0.0537
+logistic_regression   shape_only            0.9995          1.0000        0.9976    0.0094         NaN   0.0590
+      random_forest all_features            1.0000          1.0000        1.0000    0.0016         NaN   2.2132
+      random_forest   shape_only            0.9995          1.0000        0.9976    0.0036         NaN   2.1842
+                cnn    amplitude               NaN          1.0000        1.0000    0.0000        55.0  16.0786
+                cnn all_channels               NaN          1.0000        1.0000    0.0000        47.0  12.8922
+                cnn   shape_only               NaN          0.9980        1.0000    0.0000        57.0  15.8640
+               lstm    amplitude               NaN          1.0000        1.0000    0.0000        80.0  32.0136
+               lstm all_channels               NaN          1.0000        1.0000    0.0000        80.0  25.9497
+               lstm   shape_only               NaN          1.0000        1.0000    0.0001        62.0  25.7311
+                gru    amplitude               NaN          1.0000        1.0000    0.0000        80.0  75.8343
+                gru all_channels               NaN          0.9821        0.9976    0.0110        10.0  24.4046
+                gru   shape_only               NaN          1.0000        1.0000    0.0000        70.0  75.3391

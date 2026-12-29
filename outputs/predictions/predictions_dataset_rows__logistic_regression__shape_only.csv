@@ -1,0 +1,2 @@
+signal,model,predicted_class,confidence,P(Bird),P(Drone),P(Aircraft),P(Stealth UAV),uncertain,features_outside_training_range,true_class,correct
+row 1207 (test),logistic_regression__shape_only,Bird,0.6162415729405608,0.6162415729405608,6.816032973454103e-06,2.5476756800176005e-07,0.38375135625889795,True,,Stealth UAV,False
