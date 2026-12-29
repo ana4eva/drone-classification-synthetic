@@ -1,0 +1,17 @@
+# Python 3.12
+# Install into the project's virtual environment:
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+# PyTorch is the CPU-only build (no GPU needed). Install it with:
+#   .venv\Scripts\python.exe -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+
+numpy==2.5.5          # arrays, FFT
+pandas==2.2.3         # reading the CSV. 3.1.2 can be blocked by Windows Smart App Control
+scipy==1.18.1         # signal processing: STFT / spectrogram, window functions
+matplotlib==3.11.2    # all figures
+scikit-learn==1.9.1   # Logistic Regression, Random Forest, splitting, metrics
+torch==2.14.1         # 1D CNN, LSTM, GRU (CPU build, see above). Models were trained with 2.15.0;
+                      # 2.14.1 gives identical results
+ipykernel==7.4.0      # lets VS Code Jupyter notebooks run inside .venv
+pytest==9.2.0         # automated tests in tests/
+nbformat==5.11.1      # read/write notebooks (used to execute them automatically and check they run)
+nbclient==0.11.0      # run all notebook cells from the command line
